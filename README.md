@@ -10,7 +10,7 @@
   <a href="mailto:venkatvinesh46@gmail.com">Email</a>
 </p>
 
-I'm a CS student from **Mahindra University** (B.Tech, CGPA 7.96), in my final year at **École
+I'm a CS student from **Mahindra University** (B.Tech, 3 years completed), in my final year at **École
 Centrale de Lyon** (Lyon Centrale Digital Lab 2026–27). I build ML systems on noisy, real-world
 signals and measure them against honest baselines. If a number can't be traced back to real data,
 or isn't labelled as simulated, it doesn't ship.
